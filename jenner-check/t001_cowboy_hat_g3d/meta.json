@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_cowboy_hat_g3d",
+  "source_file": "Cowboy.sas",
+  "source_blob_sha": "208c154e3c58ae1fab9578a5a4b642a84eb29fe7",
+  "source_commit": "2c717d334b110fd5cd0cccbe16781a62ba14b714",
+  "notes": "Cowboy.sas copied byte-for-byte: builds the sin(sqrt(x*x+y*y)) grid in a DATA step and draws it with PROC G3D. No data or path edits."
+}

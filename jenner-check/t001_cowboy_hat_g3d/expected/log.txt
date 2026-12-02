@@ -1,0 +1,33 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /*This sas file creates a cowboy hat graphic using proc g3d and some math.*/
+5          goptions cback=black colors=(white cyan red conflict yellow);
+NOTE: GOPTIONS CBACK=black.
+NOTE: GOPTIONS COLORS=(white cyan red conflict yellow).
+6
+7          data hat;
+8             do x=-5 to 5 by .25;
+9                do y=-5 to 5 by .25;
+10                  z=sin(sqrt(x*x + y*y));
+11                  output;
+12               end;
+13            end;
+14         run;
+NOTE: DATA WORK.HAT
+
+
+NOTE: The data set WORK.HAT has 1000 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+15         title1 c=white f=swiss 'The Cowboy Hat';
+16         title2 h=2 angle=90 ' ';
+17
+18         proc g3d data=hat;
+19            plot y*x=z / ctop=yellow ctext=black;
+20         run; run;run;
+NOTE: PROC G3D data=WORK.HAT
+
+NOTE: ODS plot written: ./ods_output/g3d_surface.svg

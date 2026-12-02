@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-02T04:32:10.709437Z",
+  "_captured_run_id": "r_47c4896286d04aa5bd5eff180e406faa",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: GOPTIONS CBACK=black.",
+    "NOTE: PROC G3D data=WORK.HAT",
+    "NOTE: The data set WORK.HAT has"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}
